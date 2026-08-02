@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+
+# PyInstaller build and dist folders
+build/
+dist/
+*.spec
+
+# Extracted output folders
+Excel_Outputs/
